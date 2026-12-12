@@ -2,17 +2,23 @@
 
 Machine Learning Enthusiast
 
-## Languages and Tools
+## Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,vscode,jupyter,numpy,tensorflow,git,github" alt="Python, VS Code, Jupyter Notebook, NumPy, TensorFlow, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" />
 </p>
 
-## Interests
+## Tools
 
-- 🤖 Machine learning
-- 📊 Working with data in Jupyter Notebook
-- 🌐 Web projects on the side (HTML, CSS, JavaScript)
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,jupyter,git,github" alt="VS Code, Jupyter Notebook, Git, GitHub" />
+</p>
+
+## Libraries and Frameworks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,tensorflow" alt="NumPy, TensorFlow" />
+</p>
 
 ## Projects
 
