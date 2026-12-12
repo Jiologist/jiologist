@@ -2,6 +2,12 @@
 
 Machine Learning Enthusiast
 
+## Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,html,css,js" alt="Python, HTML, CSS, JavaScript" />
+</p>
+
 ## Tools
 
 <p>
