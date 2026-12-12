@@ -20,6 +20,7 @@ Machine Learning Enthusiast
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="pandas" />
 </p>
+
 ## Projects
 - Thesis proj cnn-model for rice paddy seed classification: (https://github.com/Jiologist/Paddy-Seed-Classsification-Model)
 
