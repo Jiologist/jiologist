@@ -6,6 +6,7 @@ Machine Learning Enthusiast
 <p>
   <img src="https://skillicons.dev/icons?i=py,html,css,js" alt="Python, HTML, CSS, JavaScript" />
 </p>
+
 ## Tools
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" />
