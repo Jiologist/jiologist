@@ -2,24 +2,19 @@
 
 Machine Learning Enthusiast
 
-## Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py" alt="Python" />
-</p>
-
 ## Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,jupyter,git,github" alt="VS Code, Jupyter Notebook, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="48" height="48" alt="Jupyter Notebook" />
 </p>
 
 ## Libraries and Frameworks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=numpy,tensorflow" alt="NumPy, TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" />
 </p>
-
 ## Projects
 
 - 💌 [A Little Surprise](https://github.com/YOUR_USERNAME/YOUR_REPO): a small interactive gift page with an envelope, a letter and a mini music player
