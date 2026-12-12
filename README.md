@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm Jiologist
 
-<!--
-**Jiologist/jiologist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+## Languages and Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=py,vscode,jupyter,numpy,tensorflow,git,github" alt="Python, VS Code, Jupyter Notebook, NumPy, TensorFlow, Git, GitHub" />
+</p>
+
+## Interests
+
+- 🤖 Machine learning
+- 📊 Working with data in Jupyter Notebook
+- 🌐 Web projects on the side (HTML, CSS, JavaScript)
+
+## Projects
+
+- 💌 [A Little Surprise](https://github.com/YOUR_USERNAME/YOUR_REPO): a small interactive gift page with an envelope, a letter and a mini music player
+
+## Get in touch
+
+- 📫 Email: your.email@example.com
