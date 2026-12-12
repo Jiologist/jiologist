@@ -27,4 +27,4 @@ Machine Learning Enthusiast
 
 ## Get in touch
 
-- 📫 Email: your.email@example.com
+- 📫 Email: mansanadesjovaniabad11@gmail.com
