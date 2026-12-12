@@ -21,7 +21,7 @@ Machine Learning Enthusiast
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="pandas" />
 </p>
 ## Projects
-- 💌 [A Little Surprise](https://github.com/YOUR_USERNAME/YOUR_REPO): a small interactive gift page with an envelope, a letter and a mini music player
+- Thesis proj cnn-model for rice paddy seed classification: (https://github.com/Jiologist/Paddy-Seed-Classsification-Model)
 
 ## Get in touch
 
